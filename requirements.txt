@@ -1,0 +1,8 @@
+# Model Context Protocol SDK (provides FastMCP).
+mcp>=1.2
+
+# The database layer and seed data use only the Python standard library
+# (sqlite3, json, dataclasses) — nothing else is required to run the server.
+
+# Test runner
+pytest>=8.0
